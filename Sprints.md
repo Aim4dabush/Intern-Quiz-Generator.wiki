@@ -9,9 +9,10 @@
 - Kimberly
   - Home Page
   - Retake Page
+- Soraya
+  - Navigation Bar
 - Pablo
   - Preparation Page
-  - Navigation Bar
 - Francesca
   - Questions Pages
 - Gabriel
