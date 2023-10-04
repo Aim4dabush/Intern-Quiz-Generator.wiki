@@ -14,3 +14,5 @@
   - Navigation Bar
 - Francesca
   - Questions Pages
+- Gabriel
+  - Questions Pages
