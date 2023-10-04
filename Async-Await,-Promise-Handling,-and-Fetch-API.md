@@ -19,7 +19,7 @@
 
 ## Combining Async / Await, Promise Handling, and Fetch calls
 
- - Example w/ try catch:
+- Example w/ try catch:
 `async function() {`
   `try {`
     `const res = await fetch('API URL');`
@@ -28,5 +28,18 @@
     `console.log(err);`
   `}`
 `}`
+
+- Example w/ then catch:
+`async function() {
+  await fetch('API URL')
+    .then(function(res) {
+      return res;
+    }).then(function(data) {
+      return data();
+    }).catch(function(err) {
+      console.log(err)
+    });
+}`
+
 
 
