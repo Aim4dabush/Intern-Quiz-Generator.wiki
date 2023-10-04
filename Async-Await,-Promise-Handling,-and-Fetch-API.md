@@ -29,6 +29,16 @@
   `}`
 `}`
 
+- Example w/ try catch and ES6:
+`async () => {`
+  `try {`
+    `const res = await fetch('API URL');`
+    `const data = await res.json();`
+  `} catch(err) {`
+    `console.log(err);`
+  `}`
+`}`
+
 - Example w/ then catch:
 `async function() {
   await fetch('API URL')
@@ -37,6 +47,18 @@
     }).then(function(data) {
       return data();
     }).catch(function(err) {
+      console.log(err)
+    });
+}`
+
+- Example w/ then catch and ES6:
+`async () => {
+  await fetch('API URL')
+    .then((res) => {
+      return res;
+    }).then((data) => {
+      return data();
+    }).catch((err) => {
       console.log(err)
     });
 }`
