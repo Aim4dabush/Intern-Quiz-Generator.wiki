@@ -17,3 +17,16 @@
 - MDN: [https://developer.mozilla.org/en-US/docs/Web/API/fetch](https://developer.mozilla.org/en-US/docs/Web/API/fetch)
 - For the purpose of our project we will only be using the GET request. But by default using `fetch('API URL')` is always a GET request.
 
+## Combining Async / Await, Promise Handling, and Fetch calls
+
+ - Example w/ try catch: ```
+async function() {
+  try {
+    const res = await fetch('API URL');
+    const data = await res.json();
+  } catch(err) {
+    console.log(err);
+  }
+}
+```
+
