@@ -1,4 +1,4 @@
-## Async / Await
+``## Async / Await
 
 - MDN: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
@@ -19,14 +19,14 @@
 
 ## Combining Async / Await, Promise Handling, and Fetch calls
 
- - Example w/ try catch: ```
-async function() {
-  try {
-    const res = await fetch('API URL');
-    const data = await res.json();
-  } catch(err) {
-    console.log(err);
-  }
-}
-```
+ - Example w/ try catch:
+`async function() {`
+  `try {`
+    `const res = await fetch('API URL');`
+    `const data = await res.json();`
+  `} catch(err) {`
+    `console.log(err);`
+  `}`
+`}`
+
 
