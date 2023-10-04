@@ -5,8 +5,10 @@
 - Jamen
   - Login Page
   - Registration Page
+  - Logout
 - Kimberly
   - Home Page
+  - Retake Page
 - Pablo
   - Preparation Page
   - Navigation Bar
