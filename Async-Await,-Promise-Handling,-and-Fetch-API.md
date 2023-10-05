@@ -13,10 +13,12 @@
 ### Then Catch
 
 - MDN: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/catch)
+- Web Dev Simplified: [https://youtu.be/DHvZLI7Db8E?si=lbm222XMTuf4sKWP](https://youtu.be/DHvZLI7Db8E?si=lbm222XMTuf4sKWP)
 
 ## Fetch API
 
 - MDN: [https://developer.mozilla.org/en-US/docs/Web/API/fetch](https://developer.mozilla.org/en-US/docs/Web/API/fetch)
+- Web Dev Simplified: [https://youtu.be/cuEtnrL9-H0?si=6LVE5sXOASPr35Kc](https://youtu.be/cuEtnrL9-H0?si=6LVE5sXOASPr35Kc)
 - For the purpose of our project we will only be using the GET request. But by default using `fetch('API URL')` is always a GET request.
 
 ## Combining Async / Await, Promise Handling, and Fetch calls
