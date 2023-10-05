@@ -35,7 +35,7 @@
 9. A blue banner will appear that says "Create Pull Request". Click it.
 10. You'll be taken to a screen to make a comment if you choose. Once you're done click the green button that says "Create Pull Request".
 11. Once you create a pull request you won't be able to click merge until someone has reviewed and approved your work. You won't be able to approve your own work.
-12. Never click the box that forces the merge without approval
+12. **NEVER CLICK THE BOX THAT FORCES THE MERGE WITHOUT APPROVAL**
 13. Once someone approves your pull request you'll see a button that says merge pull request.
 14. It will ask to confirm the merge and click the button that says "Confirm Merge".
 14. Once you merge you'll be given an option to delete your branch. Click delete branch. (It's ok because it will only delete it on the repository and not your computer)
