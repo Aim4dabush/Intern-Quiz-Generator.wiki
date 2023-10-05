@@ -21,14 +21,14 @@
 
 - Example w/ try catch:
 
-`async function() {`
+```async function() {`
   `try {`
     `const res = await fetch('API URL');`
     `const data = await res.json();`
   `} catch(err) {`
     `console.log(err);`
   `}`
-`}`
+`}```
 
 - Example w/ try catch and ES6:
 
