@@ -35,7 +35,7 @@
 - First Question:
 ![image](https://github.com/Aim4dabush/Intern-Quiz-Generator/assets/48220537/4a328100-b539-41b7-a256-b200bd50d894)
   - All questions are on the same page and you must make all your selections and then press the submit button to see which answers you got correct
-  - No
+  - No timer.
 
 ## Britannica
 
