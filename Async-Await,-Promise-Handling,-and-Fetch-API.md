@@ -20,6 +20,7 @@
 ## Combining Async / Await, Promise Handling, and Fetch calls
 
 - Example w/ try catch:
+
 `async function() {`
   `try {`
     `const res = await fetch('API URL');`
@@ -30,6 +31,7 @@
 `}`
 
 - Example w/ try catch and ES6:
+
 `async () => {`
   `try {`
     `const res = await fetch('API URL');`
@@ -40,6 +42,7 @@
 `}`
 
 - Example w/ then catch:
+
 `async function() {
   await fetch('API URL')
     .then(function(res) {
@@ -52,6 +55,7 @@
 }`
 
 - Example w/ then catch and ES6:
+
 `async () => {
   await fetch('API URL')
     .then((res) => {
