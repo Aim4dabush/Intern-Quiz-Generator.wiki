@@ -1,7 +1,7 @@
 ## Resources
 
 - Website: [https://reactrouter.com/en/6.16.0/docs/en/v6/getting-started/overview](https://reactrouter.com/en/6.16.0/docs/en/v6/getting-started/overview)
-- WebDevSimplified: [https://youtu.be/Ul3y1LXxzdU?si=4rWMlXzZjTc7b7hi](https://youtu.be/Ul3y1LXxzdU?si=4rWMlXzZjTc7b7hi)
+- Web Dev Simplified: [https://youtu.be/Ul3y1LXxzdU?si=4rWMlXzZjTc7b7hi](https://youtu.be/Ul3y1LXxzdU?si=4rWMlXzZjTc7b7hi)
 
 ## Notes
 
