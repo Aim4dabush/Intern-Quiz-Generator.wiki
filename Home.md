@@ -54,6 +54,15 @@
 9. Now you can push your work with `git push origin EdwardADev`.
 10. Go to the repository to make a pull request.
 
+### Check branches
+1. In the command line enter `git branch`.
+2. You'll see a list of all the active branches.
+3. The branch with "*" next to it is the branch you are currently on. 
+
+### Deleting a branch
+1. Make sure you are not on the branch you want to delete.
+2. In the command line enter `git branch -D ` and then the name of the branch you want to delete
+
 ### Project File Organization
 1. Pages folder is reserved for routing.
 3. Component folder is reserved for any other jsx files.
