@@ -6,7 +6,7 @@
 2. Branch name convention will be first name, first initial of last name, and followed by "Dev".
    - Example my name is Edward Arasato so my branch name will be `EdwardADev`
 3. Make sure to break up your work and push after each part is done. Typically it should be create page and/or component, then fetch data from API, then html with data, and then any functionality.
-4. Always update your branch every day before you start working even if you think there is nothing to update by using `git fetch origin master`.
+4. Always update your branch every day before you start working even if you think there is nothing to update by using `git fetch origin`.
 5. Never merge your work until I have approved the work. Make sure to message me when you make a pull request.
 
 ### Cloning
