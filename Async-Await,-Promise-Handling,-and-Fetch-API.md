@@ -1,6 +1,7 @@
 ## Async / Await
 
 - MDN: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+- WebDevSimplified: [https://youtu.be/V_Kr9OSfDeU?si=mI3uQsF6p0rrk1q0](https://youtu.be/V_Kr9OSfDeU?si=mI3uQsF6p0rrk1q0)
 
 ## Promise Handling
 
