@@ -10,6 +10,7 @@
 - First Question:
 ![image](https://github.com/Aim4dabush/Intern-Quiz-Generator/assets/48220537/bb96e732-3d25-469d-9854-15af43250ea9)
   - Page changes to the next page when the user chooses an answer. But doesn't let you know if the answer was correct.
+  - Total quiz is timed
 
 ## Lovatts
 
@@ -22,6 +23,7 @@
 ![image](https://github.com/Aim4dabush/Intern-Quiz-Generator/assets/48220537/43be2e89-b64c-436a-bc19-c1d50c6f20ec)
   - After you click your answer it tells you if you got the answer right then changes to the next question.
   - If you get the answer wrong it grays out the answer you selected and won't change until you select the right answer.
+  - Total quiz timed.
 
 ## Fun Trivia
 
@@ -46,7 +48,9 @@
 
 - First Question:
 ![image](https://github.com/Aim4dabush/Intern-Quiz-Generator/assets/48220537/cac09d62-ebe1-40d6-a252-54abe946a795)
-  - You are timed 
+  - If you select the wrong answer the border turns red and the correct question is also selected with green border.
+  - You move to the next question by clicking a button.
+  - There is a countdown per question.
 
 
 
