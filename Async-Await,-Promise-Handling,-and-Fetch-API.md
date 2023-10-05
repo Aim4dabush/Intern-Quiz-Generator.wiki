@@ -1,13 +1,14 @@
 ## Async / Await
 
 - MDN: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
-- WebDevSimplified: [https://youtu.be/V_Kr9OSfDeU?si=mI3uQsF6p0rrk1q0](https://youtu.be/V_Kr9OSfDeU?si=mI3uQsF6p0rrk1q0)
+- Web Dev Simplified: [https://youtu.be/V_Kr9OSfDeU?si=mI3uQsF6p0rrk1q0](https://youtu.be/V_Kr9OSfDeU?si=mI3uQsF6p0rrk1q0)
 
 ## Promise Handling
 
 ### Try Catch
 
 - MDN: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
+- The Coding Train: [https://youtu.be/BztW_u6HDbs?si=zhpSv_fvPNNP2Ozr](https://youtu.be/BztW_u6HDbs?si=zhpSv_fvPNNP2Ozr)
 
 ### Then Catch
 
