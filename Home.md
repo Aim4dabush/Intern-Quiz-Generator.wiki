@@ -36,10 +36,7 @@
 3. Create the branch you would like to use with `git checkout -b ` then your branch name.
    - **Note: Does not need follow naming convention since we will never see this branch.**
 4. Navigate to branch with `git checkout ` then your branch name.
-5. Once you are finish and are satisfy with your work navigate back to your dev branch with `git checkout ` then your dev branch name.
-6. You will now merge the work you did on your other branch with `git merge ` then branch name you did the work on.
-7. Then commit the merge with a note with `git commit -m "Merging work into dev branch "` then your dev branch after branch in quotation.
-8. Any questions please ask.
+5. Once you are finish and are satisfy with your work 
 
 ### Project File Organization
 1. Pages folder is reserved for routing.
