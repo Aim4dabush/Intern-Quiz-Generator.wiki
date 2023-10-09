@@ -8,7 +8,7 @@
   - Logout
 - Kimberly
   - Home Page
-  - Retake Page
+  - Finish Page
 - Soraya
   - Navigation Bar
 - Pablo
